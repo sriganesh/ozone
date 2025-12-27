@@ -83,7 +83,7 @@ export function didDocToData(doc: {
             const [, id] = s['id'].split('#')
             acc[id] = {
               type: s['type'],
-              serviceEndpoint: s['serviceEndpoint'],
+              endpoint: s['serviceEndpoint'],
             }
           }
           return acc
